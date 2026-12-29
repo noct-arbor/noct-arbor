@@ -1,4 +1,4 @@
-# Koki Miyakubo (itsukichan)
+# Koki Miyakubo
 
 フロントエンドエンジニア / 東京
 
@@ -7,7 +7,7 @@ Web 制作が中心。最近は AI エージェントを使った個人開発も
 ## 作ったもの
 
 - [**テックの栞**](https://ai-tech-log.itkdv.workers.dev) — テックニュースのダイジェストを毎日自動で公開するサイト（Astro / TypeScript / GitHub Actions / Cloudflare Workers）
-- [**techpanda**](https://techpanda.netlify.app/) — ターミナル風のポートフォリオサイト。経歴、作品、備忘録（Astro / Tailwind CSS / TypeScript、[ソースコード](https://github.com/itsukichan/techpanda)）
+- [**techpanda**](https://techpanda.netlify.app/) — ターミナル風のポートフォリオサイト。経歴、作品、備忘録（Astro / Tailwind CSS / TypeScript、[ソースコード](https://github.com/noct-arbor/techpanda)）
 
 ## 使っているもの
 
