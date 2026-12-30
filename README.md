@@ -1,5 +1,12 @@
 # Koki Miyakubo
 
+<a href="https://techpanda.netlify.app/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/noct-arbor/noct-arbor/main/images/terminal-still.svg">
+    <img src="images/terminal.svg" width="100%" alt="ターミナルでコマンドを実行すると、Koki Miyakubo、Frontend Engineer / Tokyo と表示される">
+  </picture>
+</a>
+
 フロントエンドエンジニア / 東京
 
 Web 制作が中心。最近は AI エージェントを使った個人開発も。
